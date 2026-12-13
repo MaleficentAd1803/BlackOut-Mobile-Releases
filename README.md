@@ -51,4 +51,5 @@ Official Android APK releases for **BlackOut** (`https://blackout.plogi.xyz`), a
 
 ## Known Limitations
 
-- **Background Push Notifications:** While the app is open or connected, real-time notifications are delivered over Socket.IO and the active party notification stays pinned locally. Delivery of push notifications when the app is completely killed requires Firebase Cloud Messaging (FCM) device-token support on the backend (currently Web Push VAPID only).
+- **Google Sign-In:** Requires the app signing certificate SHA-1/SHA-256 to be registered in Firebase Console for `xyz.plogi.blackout`.
+- **Android 13+ Notifications:** Requires granting the **Notifications** permission on first launch for background FCM push alerts and the ongoing live party notification.
