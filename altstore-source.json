@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.4.0",
+          "buildVersion": "10",
+          "date": "2026-12-13",
+          "localizedDescription": "Color-coded drinks & level tiers, ambient lighting, pulsing live indicators, video memory thumbnails, and rolling counters.",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.4.0/blackout-v1.4.0-unsigned.ipa",
+          "size": 13325429
+        },
+        {
           "version": "1.2.0",
           "buildVersion": "5",
           "date": "2026-12-13",
