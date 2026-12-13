@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.4.1",
+          "buildVersion": "11",
+          "date": "2026-12-13",
+          "localizedDescription": "Dashboard overhaul: Personal Pulse strip, Next-Party Spotlight hero, photo-backed Recent Archive cards, and semantic badges.",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.4.1/blackout-v1.4.1-unsigned.ipa",
+          "size": 13329307
+        },
+        {
           "version": "1.4.0",
           "buildVersion": "10",
           "date": "2026-12-13",
