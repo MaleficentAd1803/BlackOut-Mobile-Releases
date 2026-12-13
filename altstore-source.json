@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.7.2",
+          "buildVersion": "16",
+          "date": "2026-12-13",
+          "localizedDescription": "Removed Share Card background gridlines and fixed Share Link / Share Image button text overflow.",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.7.2/blackout-v1.7.2-unsigned.ipa",
+          "size": 13378146
+        },
+        {
           "version": "1.7.0",
           "buildVersion": "14",
           "date": "2026-12-13",
