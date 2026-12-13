@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.5.0",
+          "buildVersion": "12",
+          "date": "2026-12-13",
+          "localizedDescription": "Automatic Android GitHub Release update checker and manual Check for Updates in Settings.",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.5.0/blackout-v1.5.0-unsigned.ipa",
+          "size": 13341755
+        },
+        {
           "version": "1.4.1",
           "buildVersion": "11",
           "date": "2026-12-13",
