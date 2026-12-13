@@ -42,10 +42,20 @@ Official Android APK releases for **BlackOut** (`https://blackout.plogi.xyz`), a
 
 ## Installation
 
+### Android
 1. Download `blackout-vX.Y.Z+N-release.apk` from the [Latest Release](https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/latest).
 2. Open the `.apk` file on your Android device.
 3. If prompted, allow **Install unknown apps** for your browser or file manager.
 4. Launch **BlackOut** and sign in.
+
+### iOS (Free Apple ID via AltStore / SideStore — No \$99 Developer Account)
+1. Install **AltStore** or **SideStore** on your iPhone.
+2. Add the AltStore source URL:
+   `https://raw.githubusercontent.com/MaleficentAd1803/BlackOut-Mobile-Releases/main/altstore-source.json`
+   *(or download `blackout-vX.Y.Z-unsigned.ipa` from a release and open it in AltStore/SideStore)*.
+3. **Free Apple ID caveats:**
+   - Apps signed with a free Apple ID expire every **7 days** (AltStore/SideStore auto-refreshes them) and count toward the **3-app** free sideload limit.
+   - Apple restricts **APNs background push** and **CoreNFC** on free Apple IDs. If you want background push notifications on iOS without paying \$99/yr, use the **BlackOut Web PWA** (`https://blackout.plogi.xyz` → Share → **Add to Home Screen**).
 
 ---
 
