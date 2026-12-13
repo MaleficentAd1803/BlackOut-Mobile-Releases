@@ -1,7 +1,7 @@
 {
   "name": "BlackOut Releases",
   "subtitle": "Official BlackOut sideload source for AltStore & SideStore",
-  "description": "Real-time party tracker — live drink logs, shot rounds, memories, and DMs.",
+  "description": "Real-time party tracker \u2014 live drink logs, shot rounds, memories, and DMs.",
   "iconURL": "https://blackout.plogi.xyz/logo-512.png",
   "website": "https://blackout.plogi.xyz",
   "apps": [
@@ -20,7 +20,7 @@
           "date": "2026-12-13",
           "localizedDescription": "Removed Share Card background gridlines and fixed Share Link / Share Image button text overflow.",
           "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.7.2/blackout-v1.7.2-unsigned.ipa",
-          "size": 13378146
+          "size": 13378144
         },
         {
           "version": "1.7.0",
