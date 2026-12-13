@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.6.0",
+          "buildVersion": "13",
+          "date": "2026-12-13",
+          "localizedDescription": "Bespoke 1080x1920 Share Cards (Nocturne, Afterhours, Poster), iOS AltStore + SideStore updater, and iOS share sheet fix.",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.6.0/blackout-v1.6.0-unsigned.ipa",
+          "size": 13382875
+        },
+        {
           "version": "1.5.0",
           "buildVersion": "12",
           "date": "2026-12-13",
