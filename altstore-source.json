@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.7.0",
+          "buildVersion": "14",
+          "date": "2026-12-13",
+          "localizedDescription": "Still Alive? 1.5h inactivity check-in with 20m countdown and auto-end if unanswered.",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.7.0/blackout-v1.7.0-unsigned.ipa",
+          "size": 13379451
+        },
+        {
           "version": "1.6.0",
           "buildVersion": "13",
           "date": "2026-12-13",
