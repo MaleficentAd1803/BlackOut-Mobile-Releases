@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.8.1",
+          "buildVersion": "18",
+          "date": "2026-12-14",
+          "localizedDescription": "Fix clipped highlight border and optimize infinite memory canvas to 60fps (v1.8.1+18)",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.8.1/blackout-v1.8.1-unsigned.ipa",
+          "size": 13421127
+        },
+        {
           "version": "1.8.0",
           "buildVersion": "17",
           "date": "2026-12-14",
