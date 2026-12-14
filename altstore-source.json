@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.8.0",
+          "buildVersion": "17",
+          "date": "2026-12-14",
+          "localizedDescription": "Add fullscreen-compatible infinite 2D memory canvas to Gallery (v1.8.0+17)",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.8.0/blackout-v1.8.0-unsigned.ipa",
+          "size": 13413255
+        },
+        {
           "version": "1.7.2",
           "buildVersion": "16",
           "date": "2026-12-13",
