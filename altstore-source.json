@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.9.0",
+          "buildVersion": "19",
+          "date": "2026-12-16",
+          "localizedDescription": "Add mobile Admin Console (Overview, Notify, Controls, Users, Data) (v1.9.0+19)",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.9.0/blackout-v1.9.0-unsigned.ipa",
+          "size": 13486956
+        },
+        {
           "version": "1.8.1",
           "buildVersion": "18",
           "date": "2026-12-14",
