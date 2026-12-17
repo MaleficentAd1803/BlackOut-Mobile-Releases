@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.12.2",
+          "buildVersion": "25",
+          "date": "2026-12-17",
+          "localizedDescription": "v1.12.2: fix flat-table snowfall and parallax sensor physics",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.12.2/blackout-v1.12.2-unsigned.ipa",
+          "size": 13571276
+        },
+        {
           "version": "1.12.1",
           "buildVersion": "24",
           "date": "2026-12-17",
