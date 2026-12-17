@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.10.0",
+          "buildVersion": "20",
+          "date": "2026-12-17",
+          "localizedDescription": "Add calendar-driven seasonal ambient effects overlay and settings picker (v1.10.0+20)",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.10.0/blackout-v1.10.0-unsigned.ipa",
+          "size": 13506893
+        },
+        {
           "version": "1.9.0",
           "buildVersion": "19",
           "date": "2026-12-16",
