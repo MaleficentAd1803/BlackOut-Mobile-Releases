@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.12.1",
+          "buildVersion": "24",
+          "date": "2026-12-17",
+          "localizedDescription": "v1.12.1: add gate prompt toggle to create/edit party sheet",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.12.1/blackout-v1.12.1-unsigned.ipa",
+          "size": 13569746
+        },
+        {
           "version": "1.12.0",
           "buildVersion": "23",
           "date": "2026-12-17",
