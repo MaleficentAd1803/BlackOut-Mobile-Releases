@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.11.0",
+          "buildVersion": "22",
+          "date": "2026-12-17",
+          "localizedDescription": "v1.11.0: realistic layered snowbank & gyroscope snow-globe physics",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.11.0/blackout-v1.11.0-unsigned.ipa",
+          "size": 13539107
+        },
+        {
           "version": "1.10.1",
           "buildVersion": "21",
           "date": "2026-12-17",
