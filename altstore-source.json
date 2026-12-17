@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.10.1",
+          "buildVersion": "21",
+          "date": "2026-12-17",
+          "localizedDescription": "Add interactive physics-driven winter snow with wake vortices and snowbank (v1.10.1+21)",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.10.1/blackout-v1.10.1-unsigned.ipa",
+          "size": 13508479
+        },
+        {
           "version": "1.10.0",
           "buildVersion": "20",
           "date": "2026-12-17",
