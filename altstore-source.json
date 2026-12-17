@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.12.0",
+          "buildVersion": "23",
+          "date": "2026-12-17",
+          "localizedDescription": "v1.12.0: upgrade all seasonal effects with physics, trails, tap & sensor interactions",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.12.0/blackout-v1.12.0-unsigned.ipa",
+          "size": 13568548
+        },
+        {
           "version": "1.11.0",
           "buildVersion": "22",
           "date": "2026-12-17",
