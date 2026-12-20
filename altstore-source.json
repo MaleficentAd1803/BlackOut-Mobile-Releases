@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.13.0",
+          "buildVersion": "26",
+          "date": "2026-12-20",
+          "localizedDescription": "v1.13.0: atmospheric event weather widgets & OpenStreetMap place picker",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.13.0/blackout-v1.13.0-unsigned.ipa",
+          "size": 13582679
+        },
+        {
           "version": "1.12.2",
           "buildVersion": "25",
           "date": "2026-12-17",
