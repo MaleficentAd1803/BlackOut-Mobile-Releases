@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.14.0",
+          "buildVersion": "27",
+          "date": "2026-12-20",
+          "localizedDescription": "v1.14.0: interactive Party Map and merged People & Stats",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.14.0/blackout-v1.14.0-unsigned.ipa",
+          "size": 13808917
+        },
+        {
           "version": "1.13.0",
           "buildVersion": "26",
           "date": "2026-12-20",
