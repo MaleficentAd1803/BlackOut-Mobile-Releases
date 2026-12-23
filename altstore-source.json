@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.15.0",
+          "buildVersion": "28",
+          "date": "2026-12-23",
+          "localizedDescription": "v1.15.0: Home Assistant, sensor readings, and drink editing - Add live Home Assistant controls and read-only sensors to eligible parties, plus connection status in Admin. - Let joined participants end parties and return live viewers from Home Assistant to the Live tab on closure. - Add ABV and authorized drink editing to party and NFC drink pickers.",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.15.0/blackout-v1.15.0-unsigned.ipa",
+          "size": 13893216
+        },
+        {
           "version": "1.14.0",
           "buildVersion": "27",
           "date": "2026-12-20",
