@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.15.1",
+          "buildVersion": "29",
+          "date": "2026-12-24",
+          "localizedDescription": "v1.15.1: Nocturne Home Assistant UI overhaul and upgraded Android home widgets",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.15.1/blackout-v1.15.1-unsigned.ipa",
+          "size": 13911104
+        },
+        {
           "version": "1.15.0",
           "buildVersion": "28",
           "date": "2026-12-23",
