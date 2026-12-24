@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.16.0",
+          "buildVersion": "31",
+          "date": "2026-12-24",
+          "localizedDescription": "Yearly Wrapped, standalone Home Assistant Android widget, non-scrolling event tabs, em-dash cleanup (v1.16.0)",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.16.0/blackout-v1.16.0-unsigned.ipa",
+          "size": 13950650
+        },
+        {
           "version": "1.15.2",
           "buildVersion": "30",
           "date": "2026-12-24",
