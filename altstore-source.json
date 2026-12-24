@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.17.0",
+          "buildVersion": "32",
+          "date": "2026-12-24",
+          "localizedDescription": "11-chapter Spotify-style Wrapped with OpenRouter AI verdict, remove preview, add server public IPv4 to Admin (v1.17.0)",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.17.0/blackout-v1.17.0-unsigned.ipa",
+          "size": 13990999
+        },
+        {
           "version": "1.16.0",
           "buildVersion": "31",
           "date": "2026-12-24",
