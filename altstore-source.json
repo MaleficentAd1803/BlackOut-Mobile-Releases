@@ -15,6 +15,14 @@
       "tintColor": "#8ED9FF",
       "versions": [
         {
+          "version": "1.17.1",
+          "buildVersion": "33",
+          "date": "2026-12-24",
+          "localizedDescription": "Bump version to 1.17.1+33",
+          "downloadURL": "https://github.com/MaleficentAd1803/BlackOut-Mobile-Releases/releases/download/v1.17.1/blackout-v1.17.1-unsigned.ipa",
+          "size": 14300987
+        },
+        {
           "version": "1.17.0",
           "buildVersion": "32",
           "date": "2026-12-24",
